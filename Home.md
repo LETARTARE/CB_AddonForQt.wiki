@@ -4,7 +4,7 @@ Welcome to the CB_AddonForQt wiki!
 * Author: LETARTARE
 * Purpose:  Plugin to compile C++ QT applications with 'Code::Blocks'
 * Version: 3.3; State: release
-* Last update: 01. January. 2020
+* Last update: 03. January. 2020
 * Forum thread for discussion: [[http://forums.codeblocks.org/index.php/topic,20000.msg165730.html#msg165730]]
 * Link for download: [[https://github.com/LETARTARE/CB_AddOnForQt.git]]
 * Notes: Please have a look in the forum before using this plugin. Any support is welcome.
